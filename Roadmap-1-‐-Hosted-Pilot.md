@@ -1,5 +1,3 @@
-# Roadmap 1 - Hosted Pilot
-
 [All roadmaps](Product-Roadmaps) · [Release log](Release-Log)
 
 Next roadmap · [Startup and Library](Roadmap-2-Startup-and-Library)
