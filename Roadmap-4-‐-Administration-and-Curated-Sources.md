@@ -3,7 +3,7 @@
 Previous roadmap · [Roadmap 3 - Reader Workspace](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-3-%E2%80%90-Reader-Workspace
 )
 
-Next roadmap · [Personal Workspace and Stable Release](Roadmap-5-Personal-Workspace-and-Stable-Release)
+Next roadmap · [Roadmap 5 - Personal Workspace and Stable Release](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-5-%E2%80%90-Personal-Workspace-and-Stable-Release)
 
 ## Administration and Import Controls
 
