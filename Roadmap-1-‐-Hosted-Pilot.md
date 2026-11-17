@@ -1,6 +1,6 @@
 [All roadmaps](Product-Roadmaps) · [Release log](Release-Log)
 
-Next roadmap · [Startup and Library](Roadmap-2-Startup-and-Library)
+Next roadmap · [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library)
 
 ## Hosted Pilot
 
