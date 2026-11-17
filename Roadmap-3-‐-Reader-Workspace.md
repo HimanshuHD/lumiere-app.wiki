@@ -2,7 +2,7 @@
 
 Previous roadmap · [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library)
 
-Next roadmap · [Administration and Curated Sources](Roadmap-4-Administration-and-Curated-Sources)
+Next roadmap · [Roadmap 4 - Administration and Curated Sources](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-4-%E2%80%90-Administration-and-Curated-Sources)
 
 ## Reader Workspace
 
