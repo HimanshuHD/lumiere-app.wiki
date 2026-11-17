@@ -1,0 +1,53 @@
+# Roadmap 1 - Hosted Pilot
+
+[All roadmaps](Product-Roadmaps) · [Release log](Release-Log)
+
+Next roadmap · [Startup and Library](Roadmap-2-Startup-and-Library)
+
+## Hosted Pilot
+
+Prove GitHub Pages with synthetic data, then put the existing library and reader in front of approved pilot accounts.
+
+### M1.1 - Pages Contract
+
+Confirm the owner’s Pages entitlement and intended public shell before connecting live data. Test the proposed /lumiere-app/ base and callback strategy. The existing router expects the host to serve the app for direct clean URLs.
+
+[M1.1 - Pages Contract](https://github.com/HimanshuHD/lumiere-app/milestones/M1.1%20-%20Pages%20Contract) · Internal checkpoint
+
+- [#44 · docs(deploy): decide the Pages hosting and pilot access model](https://github.com/HimanshuHD/lumiere-app/issues/44)
+- [#45 · spike(deploy): prove Pages routing and OAuth callback behavior](https://github.com/HimanshuHD/lumiere-app/issues/45)
+
+**Completion criteria**
+
+Approved hosting and admission decisions plus hosted routing evidence.
+
+### M1.2 - Hosted Backend
+
+Prefer a dedicated hosted Supabase project for the pilot. Inventory records and files before using an existing target. Resolve the migration and function order from the selected revision.
+
+[M1.2 - Hosted Backend](https://github.com/HimanshuHD/lumiere-app/milestones/M1.2%20-%20Hosted%20Backend) · Internal checkpoint
+
+- [#46 · chore(db): prepare hosted Supabase schema, storage and recovery](https://github.com/HimanshuHD/lumiere-app/issues/46)
+- [#47 · chore(backend): deploy required Edge Functions and pilot feature gates](https://github.com/HimanshuHD/lumiere-app/issues/47)
+
+**Completion criteria**
+
+Hosted schema, storage permissions and required functions pass a preflight on the intended project.
+
+### M1.3 - Pilot Launch
+
+Publish the accepted main baseline first. Connect the pilot build to hosted Supabase only after backend preflight. Scope it to approved accounts, upload, library and reader.
+
+[M1.3 - Pilot Launch](https://github.com/HimanshuHD/lumiere-app/milestones/M1.3%20-%20Pilot%20Launch) · v0.1.0
+
+- [#48 · feat(auth): configure Google sign-in and hosted pilot admission](https://github.com/HimanshuHD/lumiere-app/issues/48)
+- [#49 · ci(pages): publish the validated Vite build from GitHub Actions](https://github.com/HimanshuHD/lumiere-app/issues/49)
+- [#50 · test(release): validate the hosted pilot and document recovery](https://github.com/HimanshuHD/lumiere-app/issues/50)
+
+**Completion criteria**
+
+Two approved accounts complete hosted sign-in, upload, document access, and resume.
+
+[Deployment runbook](Deployment-Runbook)
+
+Deployment references · [Route contract](https://github.com/HimanshuHD/lumiere-app/blob/main/docs/development/url-navigation.md) · [Supabase deployment notes](https://github.com/HimanshuHD/lumiere-app/blob/main/supabase/SECURITY_DEPLOYMENT.md)
