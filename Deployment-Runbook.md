@@ -1,0 +1,25 @@
+# Deployment Runbook
+
+[Hosted Pilot roadmap](Roadmap-1-Hosted-Pilot) · [Release log](Release-Log) · [Home](Home)
+
+## Deployment record
+
+- Pages URL and verified routing mode
+- Approved frontend commit and Actions run
+- Hosted Supabase project reference, applied migrations, and deployed function versions
+- Supported sign-in and pilot admission paths
+- Current feature gates and their owners
+
+## Release procedure
+
+1. Confirm the intended target, migration/function order, and compatibility with the previous frontend.
+2. Apply the verified backend changes and publish the approved Pages artifact.
+3. Check sign-in, direct reader link, upload and access with two controlled accounts.
+4. Record the accepted run and tag in the release log.
+
+## Recovery procedure
+
+- Record how to pause the pilot and redeploy the last compatible frontend.
+- Record which functions can be redeployed and the compatible schema versions.
+- Record the database recovery method and the separate mechanism for recovering Storage files.
+- Link the hosted smoke test and disposable-target recovery rehearsal from DEP-07 once filed.
