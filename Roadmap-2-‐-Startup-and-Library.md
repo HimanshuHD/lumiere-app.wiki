@@ -1,8 +1,8 @@
 [All roadmaps](Product-Roadmaps) · [Release log](Release-Log)
 
-Previous roadmap · [Hosted Pilot](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-1-%E2%80%90-Hosted-Pilot)
+Previous roadmap · [Roadmap 1 - Hosted Pilot](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-1-%E2%80%90-Hosted-Pilot)
 
-Next roadmap · [Reader Workspace](Roadmap-3-Reader-Workspace)
+Next roadmap · [Roadmap 3 - Reader Workspace](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-3-%E2%80%90-Reader-Workspace)
 
 ## Startup and Catalog Access
 
