@@ -1,0 +1,65 @@
+[All roadmaps](Product-Roadmaps) · [Release log](Release-Log)
+
+Previous roadmap · [Hosted Pilot](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-1-%E2%80%90-Hosted-Pilot)
+
+Next roadmap · [Reader Workspace](Roadmap-3-Reader-Workspace)
+
+## Startup and Catalog Access
+
+Make the hosted baseline reliable and establish the catalog permissions required by Discover.
+
+### M2.1 - Hosted Startup
+
+Review PR #43 after the pilot. Its recorded CI failure was in the browser transition suite. Coordinate the candidate build with ST-01 before closing #26.
+
+[M2.1 - Hosted Startup](https://github.com/HimanshuHD/lumiere-app/milestones/M2.1%20-%20Hosted%20Startup) · v0.2.0
+
+- [#26 · perf(startup): investigate slow initial loading and add a lightweight static loading screen](https://github.com/HimanshuHD/lumiere-app/issues/26)
+- [#51 · test(deploy): validate startup and transitions on the hosted Pages build](https://github.com/HimanshuHD/lumiere-app/issues/26)
+
+**Completion criteria**
+
+Accepted PR head has green CI and hosted navigation, startup failure, and reduced-motion evidence.
+
+### M2.2 - Catalog Authority
+
+Backend catalog rules must be proven before exposing Discover. Use signed-in user, moderator and admin roles in acceptance.
+
+[M2.2 - Catalog Authority](https://github.com/HimanshuHD/lumiere-app/milestones/M2.2%20-%20Catalog%20Authority) · Internal checkpoint
+
+- [#39](https://github.com/HimanshuHD/lumiere-app/issues/39) · feat(auth): introduce administrator and catalog moderator permissions
+- [#37](https://github.com/HimanshuHD/lumiere-app/issues/37) · feat(catalog): add admin moderation and prevent blocked editions from being re-imported
+
+**Completion criteria**
+
+Admin, moderator, and ordinary-user tests prove catalog visibility and access rules.
+
+Startup review · [Draft PR #43](https://github.com/HimanshuHD/lumiere-app/pull/43)
+
+## Discover and My Library
+
+Give readers one path from finding a shared book to saving and resuming it.
+
+### M2.3 - Shared Discovery
+
+[M2.3 - Shared Discovery](https://github.com/HimanshuHD/lumiere-app/milestones/M2.3%20-%20Shared%20Discovery) · v0.3.0
+
+- [#52 · feat(library): add explicit personal membership for shared books](https://github.com/HimanshuHD/lumiere-app/issues/52)
+- [#53 · feat(discover): add shared book discovery and details](https://github.com/HimanshuHD/lumiere-app/issues/53)
+
+**Completion criteria**
+
+Two accounts discover, save, open, and remove a shared book without duplicate storage or private metadata exposure.
+
+### M2.4 - Reading Status
+
+[M2.4 - Reading Status](https://github.com/HimanshuHD/lumiere-app/milestones/M2.4%20-%20Reading%20Status) · v0.4.0
+
+- [#55 · feat(library): unify reading status and migrate legacy lists](https://github.com/HimanshuHD/lumiere-app/issues/55)
+- [#56 · feat(ui): introduce the library shell and theme tokens](https://github.com/HimanshuHD/lumiere-app/issues/56)
+
+**Completion criteria**
+
+Collection status transitions and legacy migration pass with a responsive library shell.
+
+Parent for collection and bookmark work · [#35](https://github.com/HimanshuHD/lumiere-app/issues/35)
