@@ -2,7 +2,7 @@
 
 | Proposed version | Roadmap | Milestone | Published release |
 |---|---|---|---|
-| v0.1.0 | [Roadmap 1 - Hosted Pilot](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-1-%E2%80%90-Hosted-Pilot) | Pilot Launch | Planned |
+| v0.1.0-pilot.1 | [Roadmap 1 - Hosted Pilot](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-1-%E2%80%90-Hosted-Pilot) | Pilot Launch | [Published prerelease](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.1.0-pilot.1) |
 | v0.2.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | Hosted Startup | Planned |
 | v0.3.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | Shared Discovery | Planned |
 | v0.4.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | Reading Status | Planned |
@@ -14,4 +14,4 @@
 | v0.10.0 | [Roadmap 5 - Personal Workspace and Stable Release](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-5-%E2%80%90-Personal-Workspace-and-Stable-Release) | Profile and Uploads | Planned |
 | v1.0.0 | [Roadmap 5 - Personal Workspace and Stable Release](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-5-%E2%80%90-Personal-Workspace-and-Stable-Release) | Stable Release | Planned |
 
-After publishing, replace Planned with the GitHub release link. Record the accepted commit, deployed backend revisions where applicable, and acceptance evidence in the release notes.
+> **Hosted Pilot evidence** · [Acceptance #50](https://github.com/HimanshuHD/lumiere-app/issues/50) · [Pages](https://github.com/HimanshuHD/lumiere-app/actions/runs/44882668386) · [Supabase](https://github.com/HimanshuHD/lumiere-app/actions/runs/44882540027) · [Deferred recovery #81](https://github.com/HimanshuHD/lumiere-app/issues/81)
