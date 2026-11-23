@@ -4,6 +4,8 @@ Next roadmap · [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/
 
 ## Hosted Pilot
 
+> Released as [v0.1.0-pilot.1](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.1.0-pilot.1). The public Pages shell uses hash routes and a static OAuth callback. Google sign-in and server-enforced admission protect the pilot.
+
 Prove GitHub Pages with synthetic data, then put the existing library and reader in front of approved pilot accounts.
 
 ### M1.1 - Pages Contract
@@ -21,7 +23,7 @@ Approved hosting and admission decisions plus hosted routing evidence.
 
 ### M1.2 - Hosted Backend
 
-Prefer a dedicated hosted Supabase project for the pilot. Inventory records and files before using an existing target. Resolve the migration and function order from the selected revision.
+The pilot reuses the existing hosted Supabase project. Migration history, aggregate data and Storage inventory, and scoped access evidence are recorded in [#46](https://github.com/HimanshuHD/lumiere-app/issues/46). Hosted migrations run before Edge Function deploys. Full schema comparison, representative upgrade, and database and Storage recovery rehearsal are deferred in [#81](https://github.com/HimanshuHD/lumiere-app/issues/81).
 
 [M1.2 - Hosted Backend](https://github.com/HimanshuHD/lumiere-app/milestones/M1.2%20-%20Hosted%20Backend) · Internal checkpoint
 
