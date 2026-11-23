@@ -9,4 +9,5 @@ Lumiere helps readers discover, save, open, and resume books across PDF, EPUB, a
 - [GitHub issues](https://github.com/HimanshuHD/lumiere-app/issues)
 - [GitHub milestones](https://github.com/HimanshuHD/lumiere-app/milestones)
 
-The first planned milestone is **1.1 · Pages Contract**. The pilot follows once the Pages routing proof and hosted Supabase preflight pass.
+> **Current release · [Lumiere v0.1.0-pilot.1](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.1.0-pilot.1)**  
+> The hosted pilot is live for administrator-approved accounts. [Open Lumiere](https://himanshuhd.github.io/lumiere-app/) or see the [release log](Release-Log) and [deployment runbook](Deployment-Runbook).
