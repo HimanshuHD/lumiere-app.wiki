@@ -4,7 +4,9 @@ Next roadmap · [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/
 
 ## Hosted Pilot
 
-> Released as [v0.1.0-pilot.1](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.1.0-pilot.1). The public Pages shell uses hash routes and a static OAuth callback. Google sign-in and server-enforced admission protect the pilot.
+[v0.1.0](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.1.0) is the published production baseline for the invitation-only pilot. Backup and restore rehearsal remains deferred in [#81](https://github.com/HimanshuHD/lumiere-app/issues/81).
+
+Released as [v0.1.0-pilot.1](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.1.0-pilot.1). The public Pages shell uses hash routes and a static OAuth callback. Google sign-in and server-enforced admission protect the pilot.
 
 Prove GitHub Pages with synthetic data, then put the existing library and reader in front of approved pilot accounts.
 
