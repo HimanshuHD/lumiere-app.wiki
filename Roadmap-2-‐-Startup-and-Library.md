@@ -10,7 +10,9 @@ Make the hosted baseline reliable and establish the catalog permissions required
 
 ### M2.1 - Hosted Startup
 
-Review PR #43 after the pilot. Its recorded CI failure was in the browser transition suite. Coordinate the candidate build with ST-01 before closing #26.
+The startup build is deployed to staging at `8bd7cbc`. The `v0.2.0-rc.1` GitHub prerelease is still a draft. Track startup measurements in [#26](https://github.com/HimanshuHD/lumiere-app/issues/26) and hosted acceptance in [#51](https://github.com/HimanshuHD/lumiere-app/issues/51).
+
+After staging acceptance and required sign-off, merge [PR #117](https://github.com/HimanshuHD/lumiere-app/pull/117). Once production deployment and smoke tests pass, tag the deployed commit as `v0.2.0`, publish the release, and update its existing row in the [Release Log](https://github.com/HimanshuHD/lumiere-app/wiki/Release-Log).
 
 [M2.1 - Hosted Startup](https://github.com/HimanshuHD/lumiere-app/milestones/M2.1%20-%20Hosted%20Startup) · v0.2.0
 
