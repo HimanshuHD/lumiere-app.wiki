@@ -10,9 +10,9 @@ Make the hosted baseline reliable and establish the catalog permissions required
 
 ### M2.1 - Hosted Startup
 
-The startup build is deployed to staging at `8bd7cbc`. The `v0.2.0-rc.1` GitHub prerelease is still a draft. Track startup measurements in [#26](https://github.com/HimanshuHD/lumiere-app/issues/26) and hosted acceptance in [#51](https://github.com/HimanshuHD/lumiere-app/issues/51).
+Hosted Startup is complete and published as [v0.2.0](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.2.0). It uses the accepted [v0.2.0-rc.1](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.2.0-rc.1) revision, `3d01109`, which [deployed to production](https://github.com/HimanshuHD/lumiere-app/actions/runs/46353017915). This release covers the startup screen, transitions, and loading improvements. Catalog Authority remains a separate milestone.
 
-After staging acceptance and required sign-off, merge [PR #117](https://github.com/HimanshuHD/lumiere-app/pull/117). Once production deployment and smoke tests pass, tag the deployed commit as `v0.2.0`, publish the release, and update its existing row in the [Release Log](https://github.com/HimanshuHD/lumiere-app/wiki/Release-Log).
+See [#26](https://github.com/HimanshuHD/lumiere-app/issues/26) for startup measurements and [#51](https://github.com/HimanshuHD/lumiere-app/issues/51) for hosted acceptance.
 
 [M2.1 - Hosted Startup](https://github.com/HimanshuHD/lumiere-app/milestones/M2.1%20-%20Hosted%20Startup) · v0.2.0
 
