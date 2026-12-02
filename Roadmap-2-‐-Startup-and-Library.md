@@ -25,18 +25,17 @@ Accepted PR head has green CI and hosted navigation, startup failure, and reduce
 
 ### M2.2 - Catalog Authority
 
-Backend catalog rules must be proven before exposing Discover. Use signed-in user, moderator and admin roles in acceptance.
+[M2.2 - Catalog Authority](https://github.com/HimanshuHD/lumiere-app/milestone/5) · Internal checkpoint complete
 
-[M2.2 - Catalog Authority](https://github.com/HimanshuHD/lumiere-app/milestones/M2.2%20-%20Catalog%20Authority) · Internal checkpoint
+Catalog roles, edition moderation, and the catalog admin follow-up are complete. [PR #160](https://github.com/HimanshuHD/lumiere-app/pull/160) deployed revision `6c2c824b` to [production](https://github.com/HimanshuHD/lumiere-app/actions/runs/46887398645), and the owner confirmed the production smoke test passed.
 
-- [#39](https://github.com/HimanshuHD/lumiere-app/issues/39) · feat(auth): introduce administrator and catalog moderator permissions
-- [#37](https://github.com/HimanshuHD/lumiere-app/issues/37) · feat(catalog): add admin moderation and prevent blocked editions from being re-imported
+- [#39 · feat(auth): introduce administrator and catalog moderator permissions](https://github.com/HimanshuHD/lumiere-app/issues/39)
+- [#37 · feat(catalog): add admin moderation and prevent blocked editions from being re-imported](https://github.com/HimanshuHD/lumiere-app/issues/37)
+- [#158 · fix(catalog): address preview issues in dialogs, admin rows, and Standard Ebooks browsing](https://github.com/HimanshuHD/lumiere-app/issues/158)
 
 **Completion criteria**
 
 Admin, moderator, and ordinary-user tests prove catalog visibility and access rules.
-
-Startup review · [Draft PR #43](https://github.com/HimanshuHD/lumiere-app/pull/43)
 
 ## Discover and My Library
 
