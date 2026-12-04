@@ -63,6 +63,8 @@ Two accounts discover, save, open, and remove a shared book without duplicate st
 - [x] Hosted checks confirmed filtered sign-in return, catalog visibility and moderation, and administrator publishing of Featured Picks.
 - [x] [Release PR #178](https://github.com/HimanshuHD/lumiere-app/pull/178) shipped production revision `c64f2ce9bb8c2225e6ba7c75e4054aa9d661ee41`, tagged as `v0.3.0`.
 
+[v0.3.1 · Discover and Catalog Fixes](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.3.1) shipped a follow-up to M2.3 with fixes for shared-upload covers, reading progress and library actions, Discover navigation, and catalog EPUB import handling. [Implementation PR #181](https://github.com/HimanshuHD/lumiere-app/pull/181) shipped through [release PR #182](https://github.com/HimanshuHD/lumiere-app/pull/182). See [#180](https://github.com/HimanshuHD/lumiere-app/issues/180) for patch acceptance and the [production promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/47377833411) for deployment evidence.
+
 
 ### M2.4 - Reading Status
 
