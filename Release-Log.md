@@ -16,4 +16,15 @@
 | v0.10.0 | [Roadmap 5 - Personal Workspace and Stable Release](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-5-%E2%80%90-Personal-Workspace-and-Stable-Release) | Profile and Uploads | Planned |
 | v1.0.0 | [Roadmap 5 - Personal Workspace and Stable Release](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-5-%E2%80%90-Personal-Workspace-and-Stable-Release) | Stable Release | Planned |
 
-> **Hosted Pilot evidence** · [Acceptance #50](https://github.com/HimanshuHD/lumiere-app/issues/50) · [Pages](https://github.com/HimanshuHD/lumiere-app/actions/runs/44882668386) · [Supabase](https://github.com/HimanshuHD/lumiere-app/actions/runs/44882540027) · [Deferred recovery #81](https://github.com/HimanshuHD/lumiere-app/issues/81)
+
+## Production evidence
+
+> **v0.3.0 release evidence** · Production revision `c64f2ce9bb8c2225e6ba7c75e4054aa9d661ee41` · [Production promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/47256948135) · [Release PR #178](https://github.com/HimanshuHD/lumiere-app/pull/178) · [Discover acceptance #53](https://github.com/HimanshuHD/lumiere-app/issues/53)
+
+> **v0.2.0 release evidence** · Production revision `3d01109a260c4b435c949d2482f0907cd7cfa66a` · [Production promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/46353017915) · [Production merge PR #139](https://github.com/HimanshuHD/lumiere-app/pull/139) · [Hosted Startup acceptance #51](https://github.com/HimanshuHD/lumiere-app/issues/51)
+
+> **v0.2.0-rc.1 prerelease evidence** · Production revision `3d01109a260c4b435c949d2482f0907cd7cfa66a` · [Production promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/46353017915) · [Production merge PR #139](https://github.com/HimanshuHD/lumiere-app/pull/139) · [Hosted Startup acceptance #51](https://github.com/HimanshuHD/lumiere-app/issues/51)
+
+> **v0.1.0 release evidence** · Production revision `8862a8cf997306b0ed9903946d89e7e0b67e14d2` · [Production promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/46104009182) · [Production merge PR #118](https://github.com/HimanshuHD/lumiere-app/pull/118) · [Hosted Pilot acceptance #50](https://github.com/HimanshuHD/lumiere-app/issues/50)
+
+> **v0.1.0-pilot.1 prerelease evidence** · Production revision `be349afeb10b96aca982344bbcbf55a32eba4a95` · [Production Pages publish](https://github.com/HimanshuHD/lumiere-app/actions/runs/44882668386) · [Supabase deployment](https://github.com/HimanshuHD/lumiere-app/actions/runs/44882540027) · [Production merge PR #80](https://github.com/HimanshuHD/lumiere-app/pull/80) · [Hosted Pilot acceptance #50](https://github.com/HimanshuHD/lumiere-app/issues/50) · [Deferred recovery #81](https://github.com/HimanshuHD/lumiere-app/issues/81)
