@@ -2,20 +2,23 @@
 
 Lumiere helps readers discover, save, open, and resume books across PDF, EPUB, and TXT.
 
-- [Product roadmaps](Product-Roadmaps)
-- [Release log](Release-Log)
-- [Roadmap 1 - Hosted Pilot](Roadmap-1-%E2%80%90-Hosted-Pilot)
-- [Deployment runbook](Deployment-Runbook)
+- [Product roadmaps](https://github.com/HimanshuHD/lumiere-app/wiki/Product-Roadmaps)
+- [Release log](https://github.com/HimanshuHD/lumiere-app/wiki/Release-Log)
+- [Roadmap 1 - Hosted Pilot](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-1-%E2%80%90-Hosted-Pilot)
+- [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library)
+- [Roadmap 3 ‐ Reader Workspace](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-3-%E2%80%90-Reader-Workspace)
+- [Roadmap 4 ‐ Administration and Curated Sources](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-4-%E2%80%90-Administration-and-Curated-Sources)
+- [Roadmap 5 ‐ Personal Workspace and Stable Release](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-5-%E2%80%90-Personal-Workspace-and-Stable-Release)
+- [Deployment runbook](https://github.com/HimanshuHD/lumiere-app/wiki/Deployment-Runbook)
 - [GitHub issues](https://github.com/HimanshuHD/lumiere-app/issues)
 - [GitHub milestones](https://github.com/HimanshuHD/lumiere-app/milestones)
 
 
-## Current releases
+## Latest release
 
-| Channel | Version | Where to go |
-| --- | --- | --- |
-| Latest regular release | [v0.2.0 · Hosted startup and deployment improvements](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.2.0) | [Open Lumiere](https://himanshuhd.github.io/lumiere-app/) |
-| Startup prerelease | [v0.2.0-rc.1 · Startup Release Candidate](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.2.0-rc.1) | [Open staging](https://himanshuhd.github.io/lumiere-app/staging/) |
+**[v0.3.0 · Shared Discovery and Catalog Authority](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.3.0)**
+
+[Open Lumiere](https://himanshuhd.github.io/lumiere-app/) · [Release history](https://github.com/HimanshuHD/lumiere-app/wiki/Release-Log)
 
 Release tags identify fixed source revisions. The live and staging links follow deployments and may serve newer builds.
 
