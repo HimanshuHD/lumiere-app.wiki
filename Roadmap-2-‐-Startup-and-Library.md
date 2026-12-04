@@ -27,6 +27,8 @@ Accepted PR head has green CI and hosted navigation, startup failure, and reduce
 
 [M2.2 - Catalog Authority](https://github.com/HimanshuHD/lumiere-app/milestone/5) · Internal checkpoint complete
 
+The completed Catalog Authority checkpoint is included in the regular [v0.3.0 release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.3.0) alongside Shared Discovery.
+
 Catalog roles, edition moderation, and the catalog admin follow-up are complete. [PR #160](https://github.com/HimanshuHD/lumiere-app/pull/160) deployed revision `6c2c824b` to [production](https://github.com/HimanshuHD/lumiere-app/actions/runs/46887398645), and the owner confirmed the production smoke test passed.
 
 - [#39 · feat(auth): introduce administrator and catalog moderator permissions](https://github.com/HimanshuHD/lumiere-app/issues/39)
@@ -43,14 +45,24 @@ Give readers one path from finding a shared book to saving and resuming it.
 
 ### M2.3 - Shared Discovery
 
-[M2.3 - Shared Discovery](https://github.com/HimanshuHD/lumiere-app/milestones/M2.3%20-%20Shared%20Discovery) · v0.3.0
+[M2.3 - Shared Discovery](https://github.com/HimanshuHD/lumiere-app/milestone/6) · **Complete** · [Published in v0.3.0](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.3.0)
 
 - [#52 · feat(library): add explicit personal membership for shared books](https://github.com/HimanshuHD/lumiere-app/issues/52)
 - [#53 · feat(discover): add shared book discovery and details](https://github.com/HimanshuHD/lumiere-app/issues/53)
 
+Shared Discovery adds Discover filters and details, personal saves, administrator-curated Featured Picks, and managed categories. The Discover follow-up in [#175](https://github.com/HimanshuHD/lumiere-app/issues/175) shipped through [PR #176](https://github.com/HimanshuHD/lumiere-app/pull/176). See [#53](https://github.com/HimanshuHD/lumiere-app/issues/53) for hosted acceptance and the [production promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/47256948135) for deployment evidence.
+
 **Completion criteria**
 
 Two accounts discover, save, open, and remove a shared book without duplicate storage or private metadata exposure.
+
+**Completion evidence**
+
+- [x] Delivery issues accepted with linked PR and verification evidence.
+- [x] Hosted two-account testing confirmed readers can discover, save, open, and remove a shared book independently without duplicate copies or private metadata exposure.
+- [x] Hosted checks confirmed filtered sign-in return, catalog visibility and moderation, and administrator publishing of Featured Picks.
+- [x] [Release PR #178](https://github.com/HimanshuHD/lumiere-app/pull/178) shipped production revision `c64f2ce9bb8c2225e6ba7c75e4054aa9d661ee41`, tagged as `v0.3.0`.
+
 
 ### M2.4 - Reading Status
 
