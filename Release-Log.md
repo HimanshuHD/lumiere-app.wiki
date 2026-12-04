@@ -3,10 +3,11 @@
 | Proposed version | Roadmap | Milestone | Published release |
 |---|---|---|---|
 | v0.1.0-pilot.1 | [Roadmap 1 - Hosted Pilot](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-1-%E2%80%90-Hosted-Pilot) | Pilot Launch | [Published prerelease](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.1.0-pilot.1) |
-| v0.1.0 | [Roadmap 1 - Hosted Pilot](Roadmap-1-%E2%80%90-Hosted-Pilot) | Pilot Launch | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.1.0) |
+| v0.1.0 | [Roadmap 1 - Hosted Pilot](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-1-%E2%80%90-Hosted-Pilot) | Pilot Launch | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.1.0) |
 | v0.2.0-rc.1 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | Hosted Startup | [Published prerelease](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.2.0-rc.1) |
-| v0.2.0 | [Roadmap 2 - Startup and Library](Roadmap-2-%E2%80%90-Startup-and-Library) | Hosted Startup | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.2.0) |
+| v0.2.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | Hosted Startup | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.2.0) |
 | v0.3.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | M2.2 Catalog Authority and M2.3 Shared Discovery | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.3.0) |
+| v0.3.1 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | M2.3 Shared Discovery patch | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.3.1) |
 | v0.4.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | Reading Status | Planned |
 | v0.5.0 | [Roadmap 3 - Reader Workspace](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-3-%E2%80%90-Reader-Workspace) | Reader Shell and PDF | Planned |
 | v0.6.0 | [Roadmap 3 - Reader Workspace](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-3-%E2%80%90-Reader-Workspace) | EPUB TXT and Bookmarks | Planned |
@@ -18,6 +19,8 @@
 
 
 ## Production evidence
+
+> **v0.3.1 release evidence** · Production revision `294dd2314506512743d19d304049b3c0bcb6230d` · [Production promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/47377833411) · [Release PR #182](https://github.com/HimanshuHD/lumiere-app/pull/182) · [Patch acceptance #180](https://github.com/HimanshuHD/lumiere-app/issues/180)
 
 > **v0.3.0 release evidence** · Production revision `c64f2ce9bb8c2225e6ba7c75e4054aa9d661ee41` · [Production promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/47256948135) · [Release PR #178](https://github.com/HimanshuHD/lumiere-app/pull/178) · [Discover acceptance #53](https://github.com/HimanshuHD/lumiere-app/issues/53)
 
