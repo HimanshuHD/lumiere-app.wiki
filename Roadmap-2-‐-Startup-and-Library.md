@@ -68,7 +68,7 @@ Two accounts discover, save, open, and remove a shared book without duplicate st
 
 ### M2.4 - Reading Status
 
-[M2.4 - Reading Status](https://github.com/HimanshuHD/lumiere-app/milestones/M2.4%20-%20Reading%20Status) · v0.4.0
+[M2.4 - Reading Status](https://github.com/HimanshuHD/lumiere-app/milestone/7) · **Complete** · [Published in v0.4.0](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.4.0)
 
 - [#55 · feat(library): unify reading status and migrate legacy lists](https://github.com/HimanshuHD/lumiere-app/issues/55)
 - [#56 · feat(ui): introduce the library shell and theme tokens](https://github.com/HimanshuHD/lumiere-app/issues/56)
@@ -76,5 +76,12 @@ Two accounts discover, save, open, and remove a shared book without duplicate st
 **Completion criteria**
 
 Collection status transitions and legacy migration pass with a responsive library shell.
+
+**Completion evidence**
+
+- [x] Reading status and legacy migration accepted on [PR #187](https://github.com/HimanshuHD/lumiere-app/pull/187).
+- [x] Library shell and theme preferences accepted on [PR #188](https://github.com/HimanshuHD/lumiere-app/pull/188).
+- [x] [Release PR #189](https://github.com/HimanshuHD/lumiere-app/pull/189) shipped `276c9d8e4f21c5a7423156e45283100113fca59d` in [production promotion 47525847570](https://github.com/HimanshuHD/lumiere-app/actions/runs/47525847570).
+- [x] Record the production smoke test and publish v0.4.0.
 
 Parent for collection and bookmark work · [#35](https://github.com/HimanshuHD/lumiere-app/issues/35)
