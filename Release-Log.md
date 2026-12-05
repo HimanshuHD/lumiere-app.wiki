@@ -8,7 +8,7 @@
 | v0.2.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | Hosted Startup | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.2.0) |
 | v0.3.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | M2.2 Catalog Authority and M2.3 Shared Discovery | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.3.0) |
 | v0.3.1 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | M2.3 Shared Discovery patch | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.3.1) |
-| v0.4.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | Reading Status | Planned |
+| v0.4.0 | [Roadmap 2 - Startup and Library](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-2-%E2%80%90-Startup-and-Library) | Reading Status | [Published release](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.4.0) |
 | v0.5.0 | [Roadmap 3 - Reader Workspace](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-3-%E2%80%90-Reader-Workspace) | Reader Shell and PDF | Planned |
 | v0.6.0 | [Roadmap 3 - Reader Workspace](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-3-%E2%80%90-Reader-Workspace) | EPUB TXT and Bookmarks | Planned |
 | v0.7.0 | [Roadmap 4 - Administration and Curated Sources](https://github.com/HimanshuHD/lumiere-app/wiki/Roadmap-4-%E2%80%90-Administration-and-Curated-Sources) | Admin Workspace | Planned |
@@ -19,6 +19,8 @@
 
 
 ## Production evidence
+
+> **v0.4.0 release evidence** · Production revision `276c9d8e4f21c5a7423156e45283100113fca59d` · [Release PR #189](https://github.com/HimanshuHD/lumiere-app/pull/189) · [Release validation 47521648407](https://github.com/HimanshuHD/lumiere-app/actions/runs/47521648407) · [Pages validation 47521648450](https://github.com/HimanshuHD/lumiere-app/actions/runs/47521648450) · [Staging promotion 47516773434](https://github.com/HimanshuHD/lumiere-app/actions/runs/47516773434) · [Production promotion 47525847570](https://github.com/HimanshuHD/lumiere-app/actions/runs/47525847570) · [Supabase deploy job 145692627649](https://github.com/HimanshuHD/lumiere-app/actions/runs/47525847570/job/145692627649)
 
 > **v0.3.1 release evidence** · Production revision `294dd2314506512743d19d304049b3c0bcb6230d` · [Production promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/47377833411) · [Release PR #182](https://github.com/HimanshuHD/lumiere-app/pull/182) · [Patch acceptance #180](https://github.com/HimanshuHD/lumiere-app/issues/180)
 
