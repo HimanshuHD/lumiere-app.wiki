@@ -31,7 +31,7 @@ PDF reading, resize, keyboard access, and return to origin pass on desktop and m
 
 ### M3.2 - EPUB TXT and Bookmarks
 
-[M3.2 - EPUB TXT and Bookmarks](https://github.com/HimanshuHD/lumiere-app/milestones/M3.2%20-%20EPUB%20TXT%20and%20Bookmarks) · v0.6.0
+[M3.2 - EPUB TXT and Bookmarks](https://github.com/HimanshuHD/lumiere-app/milestone/9) · **Complete** · [Published in v0.6.0](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.6.0)
 
 - [#59 · feat(reader): improve EPUB and TXT reading controls](https://github.com/HimanshuHD/lumiere-app/issues/59)
 - [#60 · feat(reader): add private bookmarks at reading locations](https://github.com/HimanshuHD/lumiere-app/issues/60)
@@ -40,5 +40,13 @@ PDF reading, resize, keyboard access, and return to origin pass on desktop and m
 **Completion criteria**
 
 All formats restore progress and support private location bookmarks. EPUB and TXT controls retain position.
+
+**Completion evidence**
+
+- [x] EPUB and TXT reading controls accepted on [PR #195](https://github.com/HimanshuHD/lumiere-app/pull/195), closing [#59](https://github.com/HimanshuHD/lumiere-app/issues/59).
+- [x] Private location bookmarks accepted on [PR #196](https://github.com/HimanshuHD/lumiere-app/pull/196), closing [#60](https://github.com/HimanshuHD/lumiere-app/issues/60).
+- [x] Save and resume feedback accepted on [PR #197](https://github.com/HimanshuHD/lumiere-app/pull/197), closing [#61](https://github.com/HimanshuHD/lumiere-app/issues/61).
+- [x] [Staging promotion 48550771291](https://github.com/HimanshuHD/lumiere-app/actions/runs/48550771291) deployed `88c173ecfb358f6420c62a2231cd9d0b11682793`. [Release validation 48552801766](https://github.com/HimanshuHD/lumiere-app/actions/runs/48552801766) and [Pages validation 48552801254](https://github.com/HimanshuHD/lumiere-app/actions/runs/48552801254) passed.
+- [x] [Release PR #198](https://github.com/HimanshuHD/lumiere-app/pull/198) shipped `f68b71fa6c8d10a638f63bd022873a4438dd5141` in [production promotion 48556145863](https://github.com/HimanshuHD/lumiere-app/actions/runs/48556145863). [v0.6.0](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.6.0) was published at that commit.
 
 Parent for collection and bookmark work · [#35](https://github.com/HimanshuHD/lumiere-app/issues/35)
