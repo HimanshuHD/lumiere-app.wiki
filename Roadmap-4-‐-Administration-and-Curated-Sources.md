@@ -11,16 +11,22 @@ Give the owner an admin workspace and establish safeguards for external imports.
 
 ### M4.1 - Admin Workspace
 
-Land the admin workspace foundation from #40 before integrating #41. Coordinate queue acceptance across both issues in the same milestone.
+[M4.1 - Admin Workspace](https://github.com/HimanshuHD/lumiere-app/milestone/10) · **Complete** · [Published in v0.7.0](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.7.0)
 
-[M4.1 - Admin Workspace](https://github.com/HimanshuHD/lumiere-app/milestones/M4.1%20-%20Admin%20Workspace) · v0.7.0
-
-- [#40 · feat(admin): add dashboard and user access management alongside catalog administration](https://github.com/HimanshuHD/lumiere-app/issues/40)
-- [#41 · feat(profile): add authenticated moderator requests and administrator approval workflow](https://github.com/HimanshuHD/lumiere-app/issues/41)
+- [#40 · feat(admin): add dashboard and user access management alongside catalog administration](https://github.com/HimanshuHD/lumiere-app/issues/40) · [PR #199](https://github.com/HimanshuHD/lumiere-app/pull/199)
+- [#41 · feat(profile): add authenticated moderator requests and administrator approval workflow](https://github.com/HimanshuHD/lumiere-app/issues/41) · [PR #200](https://github.com/HimanshuHD/lumiere-app/pull/200)
+- [#171 · feat(admin): add a dedicated Featured Picks workspace](https://github.com/HimanshuHD/lumiere-app/issues/171) · [PR #202](https://github.com/HimanshuHD/lumiere-app/pull/202)
+- [#173 · feat(admin): add a dedicated Book Categories workspace](https://github.com/HimanshuHD/lumiere-app/issues/173) · [PR #203](https://github.com/HimanshuHD/lumiere-app/pull/203)
 
 **Completion criteria**
 
-Role management and moderator requests work for the owner, an ordinary user, and a moderator.
+Administrators can manage access, review moderator and category requests, and curate Featured Picks. Readers see their request outcomes in Profile, and administrator-only routes enforce role restrictions.
+
+**Completion evidence**
+
+- [x] All four delivery issues and [#201 admin UI polish](https://github.com/HimanshuHD/lumiere-app/issues/201) were accepted on staging. [PR #204](https://github.com/HimanshuHD/lumiere-app/pull/204) · [Staging promotion 48926343681](https://github.com/HimanshuHD/lumiere-app/actions/runs/48926343681) at `d8bcce5f01e9749b70da62413c3cb21a4fa95bf1`.
+- [x] [Release validation 48926898781](https://github.com/HimanshuHD/lumiere-app/actions/runs/48926898781), [Production sign-off](https://github.com/HimanshuHD/lumiere-app/actions/runs/48926898781/job/150479526101), and [Pages validation 48926898745](https://github.com/HimanshuHD/lumiere-app/actions/runs/48926898745) passed.
+- [x] [Release PR #205](https://github.com/HimanshuHD/lumiere-app/pull/205) shipped `195ba62402d2bb9759faad208edf659cf76cf112` in [production promotion 48927858682](https://github.com/HimanshuHD/lumiere-app/actions/runs/48927858682). [v0.7.0](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.7.0) was published at that commit.
 
 ### M4.2 - Import Safeguards
 
