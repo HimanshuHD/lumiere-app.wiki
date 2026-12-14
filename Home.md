@@ -16,7 +16,7 @@ Lumiere helps readers discover, save, open, and resume books across PDF, EPUB, a
 
 ## Latest release
 
-**[v0.7.0 · Admin Workspace](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.7.0)**
+**[v0.7.1 · Import Safeguards](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.7.1)**
 
 [Open Lumiere](https://himanshuhd.github.io/lumiere-app/) · [Release history](https://github.com/HimanshuHD/lumiere-app/wiki/Release-Log)
 
