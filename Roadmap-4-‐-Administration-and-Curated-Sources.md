@@ -30,16 +30,21 @@ Administrators can manage access, review moderator and category requests, and cu
 
 ### M4.2 - Import Safeguards
 
-The pilot gate stays active until both issues and OPDS acceptance pass. The import allowance applies to new canonical imports.
+[M4.2 - Import Safeguards](https://github.com/HimanshuHD/lumiere-app/milestone/11) · **Complete** · [Published in v0.7.1](https://github.com/HimanshuHD/lumiere-app/releases/tag/v0.7.1)
 
-[M4.2 - Import Safeguards](https://github.com/HimanshuHD/lumiere-app/milestones/M4.2%20-%20Import%20Safeguards) · Internal checkpoint
-
-- [#21 · fix(security): pin outbound DNS resolution to prevent rebinding](https://github.com/HimanshuHD/lumiere-app/issues/21)
-- [#38 · feat(catalog): enforce import quotas, concurrency limits, and resource budgets](https://github.com/HimanshuHD/lumiere-app/issues/38)
+- [#21 · fix(security): pin outbound DNS resolution to prevent rebinding](https://github.com/HimanshuHD/lumiere-app/issues/21) · [PR #212](https://github.com/HimanshuHD/lumiere-app/pull/212), [PR #213](https://github.com/HimanshuHD/lumiere-app/pull/213)
+- [#38 · feat(catalog): enforce import quotas, concurrency limits, and resource budgets](https://github.com/HimanshuHD/lumiere-app/issues/38) · [PR #206](https://github.com/HimanshuHD/lumiere-app/pull/206), [PR #208](https://github.com/HimanshuHD/lumiere-app/pull/208)
+- [#177 · fix(ci): restore staging sign-off and PR retargeting after startup failures](https://github.com/HimanshuHD/lumiere-app/issues/177) · [PR #209](https://github.com/HimanshuHD/lumiere-app/pull/209), [PR #210](https://github.com/HimanshuHD/lumiere-app/pull/210)
+- [#207 · feat(admin): manage catalog import limits and pause from the Admin workspace](https://github.com/HimanshuHD/lumiere-app/issues/207) · [PR #211](https://github.com/HimanshuHD/lumiere-app/pull/211)
 
 **Completion criteria**
 
 Controlled egress and import quotas pass hosted security, concurrency, and recovery checks.
+
+**Completion evidence**
+
+- [x] All four issues were accepted on staging. Catalog browsing and book import exercised the Supabase fallback with Render suspended. [Staging promotion](https://github.com/HimanshuHD/lumiere-app/actions/runs/49286377812).
+- [x] [Release PR #214](https://github.com/HimanshuHD/lumiere-app/pull/214) shipped `0c12c3b0dbfdc1c26ec7e137694951e658ce2571` in [production promotion 49300962900](https://github.com/HimanshuHD/lumiere-app/actions/runs/49300962900).
 
 ## Curated OPDS and RSS
 
